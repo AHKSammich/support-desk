@@ -1,0 +1,17 @@
+ticket_id,created,customer_email,subject,details,app_version,windows_version,antivirus,category,status,priority,agent_summary
+T-101,2026-12-14,mia@example.com,How do I sort by file date?,I want photos in folders by month.,4.2,Windows 11,Windows Defender,How-to,Solved,Low,Asked how to sort by date. Pointed to date rules. Solved.
+T-102,2026-12-15,oscar@example.com,Licence limit reached,I bought a new laptop and the key is refused.,4.1,Windows 11,Windows Defender,Licence,Solved,Normal,Key in use on 2 PCs. Removed from the old PC. Solved.
+T-103,2026-12-16,priya@example.com,Desktop icon does nothing,It worked yesterday. Now I click the icon and nothing happens.,4.2,Windows 11,Norvane Shield,Bug,New,Normal,Icon stopped working overnight. Restart did not help. Quarantine not checked yet.
+T-104,2026-12-17,tom@example.com,Where is my receipt?,I need it for my accountant.,4.0,Windows 10,Calder AV,Billing,Solved,Low,Asked for a receipt. Found it under Orders. Solved.
+T-105,2026-12-18,hana@example.com,Update failed,It says a file is missing after I updated.,4.1,Windows 10,Norvane Shield,Install,New,Normal,Missing file error after updating. Exact file name not known yet.
+T-106,2026-12-19,leo@example.com,Charged twice,Two charges on the same day.,4.2,Windows 11,Windows Defender,Billing,New,High,Reports two charges on one day. Needs a person to check the order.
+T-107,2026-12-20,grace@example.com,Sortwell uninstalled itself?,The program is just gone from my PC.,4.2,Windows 10,Norvane Shield,Install,Waiting on customer,Normal,Program folder is empty. Asked the customer to check quarantine.
+T-108,2026-12-21,ben@example.com,Rules run in the wrong order,My second rule runs before the first.,4.0,Windows 11,Calder AV,Bug,Waiting on customer,Normal,Rule order looks wrong. Asked for a screenshot of the rule list.
+T-109,2026-12-21,aisha@example.com,Can I use it on two PCs?,I have a desktop and a laptop.,4.1,Windows 10,Windows Defender,Licence,Solved,Low,Confirmed one licence covers 2 PCs. Solved.
+T-110,2026-12-22,victor@example.com,Error at startup,Windows says it cannot find Sortwell.exe.,4.0,Windows 11,Norvane Shield,Bug,New,Normal,Sortwell.exe is missing. Customer did not delete it. Cause not known yet.
+T-111,2026-12-23,nina@example.com,Refund please,Bought it 3 days ago and it is not for me.,4.2,Windows 10,Windows Defender,Billing,New,High,Wants a refund 3 days after buying. Needs a person to decide.
+T-112,2026-12-23,sam.k@example.com,Skip one folder,Can I leave a folder out of sorting?,4.2,Windows 11,Calder AV,How-to,Solved,Low,Asked how to skip a folder. Solved with an exclude rule.
+T-113,2026-12-24,yuki@example.com,"Reinstalled twice, still broken",It works for a minute and then stops opening.,4.1,Windows 11,Norvane Shield,Install,New,High,"Works briefly after each reinstall, then stops opening. Something may be removing it."
+T-114,2026-12-25,carlos@example.com,"New PC, lost the old one",The old PC died so I cannot remove the licence.,4.1,Windows 11,Calder AV,Licence,Waiting on customer,Normal,Cannot remove licence from a dead PC. Asked for the last 4 characters of the key.
+T-115,2026-12-26,ella@example.com,Text is too small,Hard to read on my big screen.,4.0,Windows 10,Windows Defender,How-to,Solved,Low,Asked for larger text. Changed the display setting. Solved.
+T-116,2026-12-26,jonas@example.com,Sorting is slow,It takes minutes with a large folder.,4.0,Windows 10,Calder AV,Bug,New,Normal,Slow with a large folder. Number of files not known yet.
